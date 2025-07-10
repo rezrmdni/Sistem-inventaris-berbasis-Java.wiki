@@ -23,9 +23,9 @@ CLONE PROJECT MENGGUNAKAN GIT
 
 ## 👨‍💻 Teknologi yang Digunakan
 
-- Java SE (NetBeans)
-- MySQL (via XAMPP)
-- JasperReports
+- Java SE (NetBeans) [Download Here](https://netbeans.apache.org/front/main/download/)
+- MySQL (via XAMPP) [Download Here](https://www.apachefriends.org/download.html)
+- JasperReports [Download Here](https://community.jaspersoft.com/download-jaspersoft/download-jaspersoft/)
 
 ---
 
