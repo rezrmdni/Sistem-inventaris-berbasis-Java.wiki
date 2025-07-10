@@ -1,5 +1,5 @@
 
-![Tampilan Menu](Tampilan Menu.jpeg)
+![Tampilan Menu](Tampilan menu.jpeg)
 
 # **=======================================**
 # **SISTEM INVENTARIS SEMBAKO BERBASIS JAVA**
