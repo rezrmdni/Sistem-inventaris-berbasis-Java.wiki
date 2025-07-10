@@ -1,30 +1,55 @@
-****# Project Title: Sistem Inventaris Toko Sembako****
-Proyek ini adalah aplikasi berbasis desktop yang dikembangkan menggunakan bahasa pemrograman Java dan MySQL sebagai database, bertujuan untuk membantu pengelolaan data barang, pemasok, dan transaksi di sebuah toko sembako. Sistem ini dirancang untuk mempermudah pemilik toko dalam melakukan pendataan, pembelian, penjualan, serta monitoring laporan stok dan keuangan.
 
-Tujuan Proyek:
-- Mengotomatisasi pencatatan barang masuk dan keluar.
-- Meningkatkan efisiensi pengelolaan inventaris dan transaksi.
-- Menyediakan laporan stok, pembelian, penjualan, dan keuangan secara terstruktur.
+# **=======================================**
+# **SISTEM INVENTARIS SEMBAKO BERBASIS JAVA**
+# **=======================================**
 
-Teknologi yang Digunakan:
-- Java Standard Edition (Java SE)
-- NetBeans IDE
-- MySQL Database
-- XAMPP sebagai local server
+## 🚀 Fitur Aplikasi
+- Login admin
+- Manajemen data:
+  - Pengguna
+  - Barang
+  - Supplier
+- Transaksi:
+  - Pembelian
+  - Penjualan
+- Laporan:
+  - Barang
+  - Transaksi pembelian & penjualan
 
-🚀 Fitur Utama:
-- Modul master data (Barang, Kategori, Supplier, Pengguna)
-- Modul transaksi (Pembelian, Penjualan)
-- Modul laporan (Stok, Pembelian, Penjualan, Keuangan)
-- Antarmuka pengguna yang sederhana dan mudah digunakan
+---
 
-👥 Tim Pengembang:
-Proyek ini dikerjakan secara kolaboratif oleh beberapa mahasiswa Teknik Informatika dalam rangka memenuhi tugas mata kuliah pemrograman visual.
-- Reza ramdani 202243501760
-- Ridwan Wahyu S 202243501788
-- Muhammad Syaiful 202243501765
-- Muhammad Syahrul 202243501762
-- Syaefudin Nugraha 202243501829
-- Rafly Herdianto 202243501835
-- Iqbal Pradhiska W 202243501837
-- Kevin Ramadhani P 202243501827
+## 👨‍💻 Teknologi yang Digunakan
+
+- Java SE (NetBeans)
+- MySQL (via XAMPP)
+- JasperReports
+
+---
+
+## 📌 Catatan
+
+- import database yang berada di folder db dengan nama "db_ujilevel".
+- Instal Plugin serta Library Jasper Report yang sudah saya siapkan di folder ALL JASPER(Library format .jar)
+- atau di folder db dengan nama File-Pendukung-Java.zip dan JCalender.jar (untuk cara instalnya silahkan lihat beberapa vidio di youtube) karena sudah banyak yang share.
+- Lalu tinggal buka Netbeans Teman2 open file di folder yang sudah kalian letakan.
+- Pastikan file `.jar` dan `.sql` tidak diubah nama atau struktur folder-nya.
+- Instalasi library pihak ketiga dapat dicari panduannya di YouTube jika belum familiar (misalnya cara install `JCalendar.jar`).
+
+---
+
+## 🧑‍🤝‍🧑 Tim Pengembang
+
+Proyek ini dikembangkan oleh mahasiswa Teknik Informatika Universitas Indraprasta PGRI sebagai bagian dari tugas kelompok mata kuliah Pemrograman Visual.
+Tim Pengembang :
+  - Reza ramdani 202243501760
+  - Ridwan Wahyu S 202243501788
+  - Muhammad Syaiful 202243501765
+  - Muhammad Syahrul 202243501762
+  - Syaefudin Nugraha 202243501829
+  - Rafly Herdianto 202243501835
+  - Iqbal Pradhiska W 202243501837
+  - Kevin Ramadhani P 202243501827
+
+===========================================
+              TERIMA KASiH
+===========================================
