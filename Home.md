@@ -1,5 +1,5 @@
 
-![Tampilan Menu](https://drive.google.com/file/d/1o4aaouBU7NfmK-z4hBdEyDeFDj1VT746/view?usp=drive_link)
+![Tampilan Menu](Tampilan Menu.jpeg)
 
 # **=======================================**
 # **SISTEM INVENTARIS SEMBAKO BERBASIS JAVA**
